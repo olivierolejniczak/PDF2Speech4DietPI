@@ -1,0 +1,38 @@
+# PDF to Speech .gitignore
+
+# Generated files
+pdf-to-speech.sh
+
+# TTS binaries and models (large, downloaded at runtime)
+tts/piper/
+tts/voices/
+
+# Output audio files
+tts/output/
+
+# Temporary files
+tmp/
+*.tmp
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+lib/__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test files
+*.pdf
+!examples/*.pdf
+
+# Logs
+*.log
